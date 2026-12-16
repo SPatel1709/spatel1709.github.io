@@ -11,7 +11,7 @@ export const profile = {
   school: 'IIT Kharagpur',
   degree: 'B.Tech CSE',
   role: 'Incoming C++ Infra Dev @ HFT',
-  intro: "I’m a Computer Science & Engineering student who’s especially interested in modern C++, concurrency and low-latency systems. Lately, I’ve been exploring open-source C++ projects. I also enjoy algorithmic and quantitative trading challenges.",
+  intro: "I’m a Computer Science & Engineering student who’s especially interested in modern C++, concurrency and low-latency systems. I also enjoy algorithmic and quantitative trading challenges.",
   stack: {
     Languages: ['C++17/20', 'C', 'Python'],
     Systems: ['Linux', 'POSIX'],
