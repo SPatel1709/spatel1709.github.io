@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Shrey Patel — IIT Kharagpur CSE student, C++ and systems programming enthusiast, former Samsung R&D intern.">
+  <meta name="theme-color" content="#1e1e2e">
+  <title>Shrey Patel · Systems &amp; Software</title>
+  <link rel="icon" href="./assets/favicon.png" type="image/png">
+  <link rel="stylesheet" href="./css/style.css">
+  <script type="module" src="./js/main.js"></script>
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="header">
+    <div class="container nav">
+      <a class="brand" href="#top" aria-label="Shrey Patel home">sp<span>.</span></a>
+      <div class="nav-right">
+        <nav class="nav-links" aria-label="Main navigation">
+          <a href="#experience">Experience</a>
+          <a href="#projects">Projects</a>
+        </nav>
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to light mode">
+          <span class="theme-icon" aria-hidden="true">◐</span>
+          <span id="theme-label">Light</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container" id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-content">
+        <a id="profile-handle" class="handle" href="https://github.com/SPatel1709" target="_blank" rel="noopener noreferrer">@SPatel1709</a>
+        <h1 id="hero-title">Shrey Patel<span class="accent-dot">.</span></h1>
+        <p class="intro" id="intro"></p>
+        <div class="socials" id="social-links" aria-label="Social links"></div>
+      </div>
+
+      <aside class="terminal-shell" aria-label="Interactive portfolio terminal">
+        <div class="terminal">
+          <div class="terminal-bar">
+            <div class="window-dots" aria-hidden="true"><i></i><i></i><i></i></div>
+            <span id="terminal-title">shrey@portfolio</span>
+            <span class="terminal-mode">~/</span>
+          </div>
+          <div class="terminal-body">
+            <p class="command-line"><span class="prompt">$</span> <span id="terminal-command">whoami</span></p>
+            <div class="terminal-output" id="terminal-output" role="status" aria-live="polite"></div>
+            <form class="terminal-form" id="terminal-form">
+              <label class="prompt" for="terminal-input">$</label>
+              <input id="terminal-input" class="terminal-input" aria-label="Portfolio terminal command" spellcheck="false" autocomplete="off" autocapitalize="none" placeholder="enter a command">
+              <button class="run" type="submit">Run</button>
+            </form>
+            <div class="terminal-hints">Type <button data-command="help" type="button">help</button> to see commands.</div>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <section class="section" id="stack" aria-labelledby="stack-title">
+      <h2 id="stack-title">Languages &amp; tools</h2>
+      <dl class="stack" id="stack-list"></dl>
+    </section>
+
+    <section class="section" id="experience" aria-labelledby="experience-title">
+      <div class="section-heading"><h2 id="experience-title">Experience &amp; education</h2></div>
+      <div class="project-stage experience-stage">
+        <div class="timeline" id="experience-list" role="group" aria-label="Select an experience"></div>
+        <div class="preview-dock">
+          <article id="experience-preview" class="glass-preview">
+            <div class="preview-meta"><span id="experience-kind"></span><span id="experience-status"></span></div>
+            <h3 id="experience-role"></h3>
+            <p id="experience-place"></p>
+            <p id="experience-detail"></p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="projects" aria-labelledby="projects-title">
+      <div class="section-heading">
+        <h2 id="projects-title">Projects<span class="accent-dot">.</span></h2>
+        <a id="all-repositories" class="text-link" href="https://github.com/SPatel1709?tab=repositories" target="_blank" rel="noopener noreferrer">All repositories</a>
+      </div>
+      <div class="project-stage">
+        <div class="preview-dock">
+          <a id="project-preview" class="glass-preview" target="_blank" rel="noopener noreferrer">
+            <div class="preview-meta">
+              <span id="preview-category"></span>
+            </div>
+            <h3 id="preview-name"></h3>
+            <p id="preview-copy"></p>
+            <span id="preview-link">View repository <span aria-hidden="true">↗</span></span>
+          </a>
+        </div>
+        <div class="projects" id="project-list"></div>
+      </div>
+      <button id="more" aria-controls="project-list">Load more projects</button>
+    </section>
+
+    <noscript><p class="noscript">This portfolio uses a small amount of JavaScript to load its content. Please enable JavaScript, or view my work on <a href="https://github.com/SPatel1709">GitHub</a>.</p></noscript>
+  </main>
+
+  <a class="up" href="#top" aria-label="Scroll to top" hidden><span>↑</span></a>
+  <footer hidden>
+    <div class="container footer-inner">
+      <p>© <span id="year">2026</span> <span id="footer-name">Shrey Patel</span></p>
+      <a href="#top">Back to top</a>
+    </div>
+  </footer>
+</body>
+</html>
