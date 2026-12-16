@@ -4,15 +4,16 @@ export const experience = [
   {
     kind: 'Education',
     name: 'IIT Kharagpur',
-    role: 'B.Tech · Computer Science & Engineering',
+    role: 'Final Year @ B.Tech CSE',
     period: '2023 – 2027',
     current: true,
-    detail: 'Final-year student with a 9.43/10 CGPA.',
+    detail: '9.43/10 CGPA',
   },
   {
     kind: 'Internship',
     name: 'Samsung R&D Institute Bangalore',
     role: 'Advanced Developer Intern',
     period: 'May – Jul 2026',
+    detail: 'Worked on Optimising pipeline for Multi-Class classification and Text Extraction from Chat messages using non-LLM methods.'
   },
 ];
