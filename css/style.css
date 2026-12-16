@@ -81,7 +81,7 @@ a:focus-visible, button:focus-visible, input:focus-visible {
 
 /* Header */
 .header { border-bottom: 1px solid var(--border); }
-.nav { display: flex; justify-content: space-between; align-items: center; min-height: 74px; gap: 18px; }
+.nav { display: flex; justify-content: flex-end; align-items: center; min-height: 74px; gap: 18px; }
 .brand { font: 800 27px/1 var(--mono); letter-spacing: -.12em; }
 .brand span, .accent-dot { color: var(--warm); }
 .nav-right, .nav-links { display: flex; align-items: center; gap: 27px; }
@@ -398,7 +398,19 @@ html[data-theme="dark"] body {background:var(--bg)}
   .glass-preview h3 {font-size:19px;margin:12px 0 6px}
   #preview-copy {font-size:14px;line-height:1.42;margin-bottom:12px}
   .preview-meta,#preview-link {font-size:11px}
-  .project-row {padding:13px 9px 13px 18px;scroll-margin-top:245px}
+  .project-row {padding:13px 9px 13px 18px}
+}
+@media(max-width:740px) and (min-height:461px){
+  #projects {--dock-half:110px;scroll-margin-top:max(0px,calc(50dvh - var(--dock-half) - 120px))}
+  #projects .preview-dock {
+    top:max(12px,calc(50vh - var(--dock-half)));
+    top:max(12px,calc(50dvh - var(--dock-half)));
+    max-width:370px;
+    background:none;
+  }
+  #projects .project-row {scroll-margin-top:calc(50dvh + var(--dock-half) + 6px)}
+}
+@media(max-width:740px){
   .project-row h3 {font-size:16px}
 }
 @media(max-width:365px){#project-preview{min-height:218px}}

@@ -87,7 +87,16 @@ export function renderProjects(projects) {
     }
   });
   const preview = document.getElementById('project-preview');
-  const narrow = matchMedia('(max-width: 740px)');
+  const centered = matchMedia('(max-width: 740px) and (min-height: 461px)');
+  const dock = preview.parentElement;
+  const section = document.getElementById('projects');
+  // Recenter after fonts load or a repository description changes height.
+  function measureDock() {
+    section.style.setProperty('--dock-half', dock.offsetHeight / 2 + 'px');
+    schedule();
+  }
+  if (window.ResizeObserver) new ResizeObserver(measureDock).observe(dock);
+
   let active, frame, keyboardRow, pointerRow;
 
   function refreshDescription(row) {
@@ -120,7 +129,10 @@ export function renderProjects(projects) {
     frame = 0;
     const box = grid.getBoundingClientRect();
     const rows = grid.children;
-    const focusLine = innerHeight * (narrow.matches ? .56 : .50);
+    // Keep the selected link just below the floating card.
+    const focusLine = centered.matches
+      ? Math.min(innerHeight - 30, innerHeight / 2 + dock.offsetHeight / 2 + 24)
+      : innerHeight / 2;
     // Ease the focus line down near the footer so the last row is reachable.
     const remaining = document.documentElement.scrollHeight - innerHeight - scrollY;
     const allowance = footer.hidden ? 0 : Math.max(0,box.bottom - remaining - focusLine);
